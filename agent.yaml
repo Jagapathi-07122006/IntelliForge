@@ -1,0 +1,10 @@
+spec_version: "0.1.0"
+name: intelliforge
+version: "1.0.0"
+description: "A deterministic code-quality planning agent for reviewing supplied source snippets and proposing structured improvements."
+tools:
+  - inspect-source
+  - assess-code-quality
+  - generate-improvement-plan
+skills:
+  - evidence-based-code-review

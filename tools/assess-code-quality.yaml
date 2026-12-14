@@ -1,0 +1,11 @@
+name: assess-code-quality
+description: Generate heuristic review signals from source metrics.
+inputs:
+  metrics:
+    type: object
+    required: true
+outputs:
+  finding_count:
+    type: integer
+  findings:
+    type: array

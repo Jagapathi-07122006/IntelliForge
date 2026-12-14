@@ -1,0 +1,16 @@
+name: inspect-source
+description: Calculate transparent text-level metrics from supplied source text.
+inputs:
+  source:
+    type: string
+    required: true
+  language:
+    type: string
+    required: false
+outputs:
+  total_lines:
+    type: integer
+  nonempty_lines:
+    type: integer
+  function_like_count:
+    type: integer

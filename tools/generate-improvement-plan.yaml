@@ -1,0 +1,16 @@
+name: generate-improvement-plan
+description: Build a human-review checklist grounded in source metrics.
+inputs:
+  source:
+    type: string
+    required: true
+  language:
+    type: string
+    required: false
+outputs:
+  metrics:
+    type: object
+  assessment:
+    type: object
+  improvement_plan:
+    type: array

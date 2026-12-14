@@ -1,0 +1,4 @@
+{
+  "language": "python",
+  "source": "def normalize_name(value):\n    if value is None:\n        return \"\"\n    return value.strip().title()\n"
+}
